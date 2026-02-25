@@ -46,4 +46,5 @@ Dashboard ini memiliki beberapa visualisasi utama, yaitu:
 ![Dashboard Preview](Screenshot%202026-02-26%20011824.png)
 
 ## 👤 Author
+Rafid Arya Bahtiar
 Project Portofolio Data Analyst – 2026
