@@ -43,7 +43,7 @@ Dashboard ini memiliki beberapa visualisasi utama, yaitu:
 - GitHub (Dokumentasi project dan portofolio)
 
 ## 📷 Preview Dashboard
-![Dashboard Preview](Screenshot%2026-02-26%011824.png)
+![Dashboard Preview](Screenshot%202026-02-26%20011824.png)
 
 ## 👤 Author
 Project Portofolio Data Analyst – 2026
